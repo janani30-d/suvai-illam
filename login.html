@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Suvai Illam</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Login CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <section class="si-auth-page">
+
+        <!-- TOP RIGHT CONTROLS -->
+        <div class="si-auth-top-controls">
+
+            <!-- Dark Mode -->
+            <button type="button"
+                    class="si-auth-mode-btn"
+                    id="siDarkToggle"
+                    aria-label="Toggle dark mode"
+                    title="Dark Mode">
+
+                <i class="fa-regular fa-moon"></i>
+
+            </button>
+
+            <!-- RTL -->
+            <button type="button"
+                    class="si-auth-mode-btn"
+                    id="siRtlToggle"
+                    aria-label="Toggle RTL"
+                    title="Toggle RTL">
+
+                <i class="fa-solid fa-right-left"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- LOGIN CARD -->
+        <div class="si-auth-card">
+
+            <!-- LOGO -->
+            <a href="index.html" class="si-auth-logo">
+
+                <img src="images/logo.png"
+                     alt="Suvai Illam Logo">
+
+            </a>
+
+
+            <!-- HEADING -->
+            <div class="si-auth-heading">
+
+                <div class="si-auth-eyebrow">
+                    WELCOME BACK
+                </div>
+
+                <h1>Welcome to Suvai Illam</h1>
+
+                <p>
+                    Login to continue your dining experience.
+                </p>
+
+            </div>
+
+
+            <!-- LOGIN FORM -->
+            <form class="si-auth-form" id="siLoginForm">
+
+                <!-- EMAIL -->
+                <div class="si-auth-input-group">
+
+                    <label for="loginEmail">
+                        Email Address
+                    </label>
+
+                    <div class="si-auth-input-wrap">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input type="email"
+                               id="loginEmail"
+                               name="email"
+                               placeholder="Enter your email address"
+                               autocomplete="email"
+                               required>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PASSWORD -->
+                <div class="si-auth-input-group">
+
+                    <label for="loginPassword">
+                        Password
+                    </label>
+
+                    <div class="si-auth-input-wrap">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input type="password"
+                               id="loginPassword"
+                               name="password"
+                               placeholder="Enter your password"
+                               autocomplete="current-password"
+                               required>
+
+                        <button type="button"
+                                class="si-auth-eye"
+                                data-password-toggle="loginPassword"
+                                aria-label="Show password">
+
+                            <i class="fa-regular fa-eye"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- REMEMBER + FORGOT -->
+                <div class="si-auth-options">
+
+                    <label class="si-auth-remember">
+
+                        <input type="checkbox"
+                               id="rememberMe"
+                               name="remember">
+
+                        <span>Remember Me</span>
+
+                    </label>
+
+                    <a href="forgot-password.html"
+                       class="si-auth-forgot">
+
+                        Forgot Password?
+
+                    </a>
+
+                </div>
+
+
+                <!-- LOGIN BUTTON -->
+                <button type="submit" class="si-auth-submit">
+
+                    Login
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </form>
+
+
+            <!-- DIVIDER -->
+            <div class="si-auth-divider">
+
+                <span>Or continue with</span>
+
+            </div>
+
+
+            <!-- SOCIAL LOGIN -->
+            <div class="si-auth-social">
+
+                <!-- GOOGLE -->
+                <button type="button"
+                        class="si-auth-social-btn"
+                        aria-label="Continue with Google">
+
+                    <svg viewBox="0 0 48 48"
+                         xmlns="http://www.w3.org/2000/svg">
+
+                        <path fill="#4285F4"
+                              d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11c-.5 2.5-1.9 4.6-4 6v5h6.5c3.8-3.5 6.1-8.6 6.1-14.7Z"/>
+
+                        <path fill="#34A853"
+                              d="M24 44c5.5 0 10.1-1.8 13.5-4.8l-6.5-5c-1.8 1.2-4.1 1.9-7 1.9-5.4 0-10-3.6-11.6-8.5H5.7v5.2C9.1 39.5 16 44 24 44Z"/>
+
+                        <path fill="#FBBC05"
+                              d="M12.4 27.6a12 12 0 0 1 0-7.2v-5.2H5.7a20 20 0 0 0 0 17.6l6.7-5.2Z"/>
+
+                        <path fill="#EA4335"
+                              d="M24 12.1c3 0 5.7 1 7.8 3.1l5.8-5.8C34.1 6.1 29.5 4 24 4 16 4 9.1 8.5 5.7 15.2l6.7 5.2c1.6-4.9 6.2-8.3 11.6-8.3Z"/>
+
+                    </svg>
+
+                </button>
+
+
+                <!-- FACEBOOK -->
+                <button type="button"
+                        class="si-auth-social-btn"
+                        aria-label="Continue with Facebook">
+
+                    <svg viewBox="0 0 24 24"
+                         xmlns="http://www.w3.org/2000/svg">
+
+                        <path fill="#1877F2"
+                              d="M24 12a12 12 0 1 0-13.875 11.85v-8.38H7.078V12h3.047V9.356c0-3.008 1.792-4.67 4.533-4.67 1.313 0 2.686.235 2.686.235v2.953h-1.514c-1.49 0-1.955.925-1.955 1.874V12h3.328l-.532 3.47h-2.796v8.38A12.002 12.002 0 0 0 24 12Z"/>
+
+                    </svg>
+
+                </button>
+
+
+                <!-- APPLE -->
+                <button type="button"
+                        class="si-auth-social-btn"
+                        aria-label="Continue with Apple">
+
+                    <svg viewBox="0 0 24 24"
+                         xmlns="http://www.w3.org/2000/svg">
+
+                        <path fill="#000000"
+                              d="M16.365 1.43c0 1.14-.416 2.207-1.247 3.2-.998 1.177-2.206 1.858-3.524 1.75a3.75 3.75 0 0 1-.028-.463c0-1.095.477-2.266 1.32-3.227.42-.485.954-.889 1.59-1.212.635-.319 1.235-.496 1.8-.528.053.16.089.32.089.48Zm4.96 16.104c-.36.83-.787 1.594-1.28 2.294-.672.954-1.222 1.613-1.645 1.975-.656.608-1.36.92-2.115.938-.541 0-1.193-.154-1.955-.466-.764-.31-1.466-.464-2.11-.464-.675 0-1.397.154-2.17.464-.775.312-1.4.475-1.876.49-.725.03-1.446-.29-2.165-.962-.458-.393-1.032-1.074-1.72-2.043-.74-1.067-1.35-2.306-1.83-3.72-.514-1.523-.77-2.998-.77-4.424 0-1.634.353-3.045 1.06-4.23.555-.95 1.297-1.7 2.227-2.25.93-.55 1.933-.83 3.012-.848.59 0 1.365.182 2.33.54.962.36 1.58.542 1.852.542.203 0 .89-.213 2.055-.637 1.102-.396 2.033-.56 2.796-.493 2.065.167 3.616.98 4.647 2.444-1.846 1.118-2.758 2.683-2.74 4.69.017 1.565.586 2.867 1.704 3.9.506.48 1.072.85 1.702 1.11-.136.395-.273.775-.412 1.15Z"/>
+
+                    </svg>
+
+                </button>
+
+            </div>
+
+
+            <!-- REGISTER LINK -->
+            <div class="si-auth-switch">
+
+                Don't have an account?
+
+                <a href="register.html">
+                    Create Account
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- LOGIN JS -->
+    <script src="js/main.js"></script>
+
+</body>
+</html>

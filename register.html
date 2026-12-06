@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | Suvai Illam</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- =====================================
+         REGISTER PAGE
+    ====================================== -->
+
+    <section class="si-auth-page si-register-page">
+
+        <!-- TOP CONTROLS -->
+        <div class="si-auth-top-controls">
+
+            <!-- DARK MODE -->
+            <button type="button"
+                    class="si-auth-mode-btn"
+                    id="siDarkToggle"
+                    aria-label="Switch to Dark Mode"
+                    title="Dark Mode">
+
+                <i class="fa-regular fa-moon"></i>
+
+            </button>
+
+            <!-- RTL -->
+            <button type="button"
+                    class="si-auth-mode-btn"
+                    id="siRtlToggle"
+                    aria-label="Switch to RTL"
+                    title="Switch to RTL">
+
+                <i class="fa-solid fa-right-left"></i>
+
+            </button>
+
+        </div>
+
+
+        <!-- REGISTER CARD -->
+        <div class="si-auth-card si-register-card">
+
+            <!-- LOGO -->
+            <a href="index.html" class="si-auth-logo">
+
+                <img src="images/logo.png"
+                     alt="Suvai Illam Logo">
+
+            </a>
+
+
+            <!-- HEADING -->
+            <div class="si-auth-heading">
+
+                <span class="si-auth-eyebrow">
+                    JOIN OUR FAMILY
+                </span>
+
+                <h1>Create Your Account</h1>
+
+                <p>
+                    Sign up and enjoy a delightful dining experience
+                    with Suvai Illam.
+                </p>
+
+            </div>
+
+
+            <!-- REGISTER FORM -->
+            <form class="si-auth-form si-register-form"
+                  id="siRegisterForm">
+
+
+                <!-- FULL NAME -->
+                <div class="si-auth-field">
+
+                    <label for="registerName">
+                        Full Name
+                    </label>
+
+                    <div class="si-auth-input-wrap">
+
+                        <i class="fa-regular fa-user"></i>
+
+                        <input type="text"
+                               id="registerName"
+                               name="name"
+                               placeholder="Enter your full name"
+                               autocomplete="name"
+                               required>
+
+                    </div>
+
+                </div>
+
+
+                <!-- EMAIL -->
+                <div class="si-auth-field">
+
+                    <label for="registerEmail">
+                        Email Address
+                    </label>
+
+                    <div class="si-auth-input-wrap">
+
+                        <i class="fa-regular fa-envelope"></i>
+
+                        <input type="email"
+                               id="registerEmail"
+                               name="email"
+                               placeholder="Enter your email address"
+                               autocomplete="email"
+                               required>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PHONE NUMBER -->
+                <div class="si-auth-field">
+
+                    <label for="registerPhone">
+                        Phone Number
+                    </label>
+
+                    <div class="si-auth-input-wrap">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <input type="tel"
+                               id="registerPhone"
+                               name="phone"
+                               placeholder="Enter your phone number"
+                               autocomplete="tel"
+                               inputmode="tel"
+                               required>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PASSWORD -->
+                <div class="si-auth-field">
+
+                    <label for="registerPassword">
+                        Password
+                    </label>
+
+                    <div class="si-auth-input-wrap">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input type="password"
+                               id="registerPassword"
+                               name="password"
+                               placeholder="Create a password"
+                               autocomplete="new-password"
+                               required>
+
+                        <button type="button"
+                                class="si-auth-eye"
+                                data-password-toggle="registerPassword"
+                                aria-label="Show password">
+
+                            <i class="fa-regular fa-eye"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONFIRM PASSWORD -->
+                <div class="si-auth-field">
+
+                    <label for="confirmPassword">
+                        Confirm Password
+                    </label>
+
+                    <div class="si-auth-input-wrap">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input type="password"
+                               id="confirmPassword"
+                               name="confirmPassword"
+                               placeholder="Confirm your password"
+                               autocomplete="new-password"
+                               required>
+
+                        <button type="button"
+                                class="si-auth-eye"
+                                data-password-toggle="confirmPassword"
+                                aria-label="Show password">
+
+                            <i class="fa-regular fa-eye"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- TERMS & CONDITIONS -->
+                <div class="si-register-terms">
+
+                    <label class="si-register-checkbox">
+
+                        <input type="checkbox"
+                               id="registerTerms"
+                               name="terms"
+                               required>
+
+                        <span>
+                            I agree to the
+                            <a href="terms.html">Terms & Conditions</a>
+                            and
+                            <a href="privacy.html">Privacy Policy</a>.
+                        </span>
+
+                    </label>
+
+                </div>
+
+
+                <!-- CREATE ACCOUNT BUTTON -->
+                <button type="submit"
+                        class="si-auth-submit si-register-submit">
+
+                    <span>Create Account</span>
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+
+            </form>
+
+
+            <!-- DIVIDER -->
+            <div class="si-auth-divider">
+
+                <span>Or sign up with</span>
+
+            </div>
+
+
+            <!-- SOCIAL SIGNUP -->
+            <div class="si-auth-social">
+
+
+                <!-- GOOGLE -->
+                <button type="button"
+                        class="si-auth-social-btn"
+                        aria-label="Sign up with Google">
+
+                    <svg viewBox="0 0 48 48"
+                         width="21"
+                         height="21"
+                         xmlns="http://www.w3.org/2000/svg">
+
+                        <path fill="#4285F4"
+                              d="M43.6 24.5c0-1.4-.1-2.8-.4-4.1H24v7.8h11a9.4 9.4 0 0 1-4.1 6.2v5.1h6.6c3.9-3.6 6.1-8.8 6.1-15Z"/>
+
+                        <path fill="#34A853"
+                              d="M24 44c5.5 0 10.1-1.8 13.5-4.9l-6.6-5.1c-1.8 1.2-4 2-6.9 2-5.3 0-9.8-3.6-11.4-8.4H5.8v5.3A20 20 0 0 0 24 44Z"/>
+
+                        <path fill="#FBBC05"
+                              d="M12.6 27.6a12 12 0 0 1 0-7.2v-5.3H5.8a20 20 0 0 0 0 17.8l6.8-5.3Z"/>
+
+                        <path fill="#EA4335"
+                              d="M24 12c3 0 5.7 1 7.8 3.1l5.8-5.8C34.1 6 29.5 4 24 4A20 20 0 0 0 5.8 15.1l6.8 5.3C14.2 15.6 18.7 12 24 12Z"/>
+
+                    </svg>
+
+                </button>
+
+
+                <!-- FACEBOOK -->
+                <button type="button"
+                        class="si-auth-social-btn"
+                        aria-label="Sign up with Facebook">
+
+                    <svg viewBox="0 0 24 24"
+                         width="21"
+                         height="21"
+                         xmlns="http://www.w3.org/2000/svg">
+
+                        <path fill="#1877F2"
+                              d="M24 12a12 12 0 1 0-13.875 11.85v-8.38H7.078V12h3.047V9.356c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953h-1.513c-1.49 0-1.956.925-1.956 1.874V12h3.328l-.532 3.47h-2.796v8.38A12.003 12.003 0 0 0 24 12Z"/>
+
+                    </svg>
+
+                </button>
+
+
+                <!-- APPLE -->
+                <button type="button"
+                        class="si-auth-social-btn"
+                        aria-label="Sign up with Apple">
+
+                    <svg viewBox="0 0 24 24"
+                         width="21"
+                         height="21"
+                         xmlns="http://www.w3.org/2000/svg">
+
+                        <path fill="#000000"
+                              d="M16.37 12.62c.02 2.08 1.82 2.77 1.84 2.78-.02.05-.29.99-.96 1.96-.58.83-1.18 1.65-2.13 1.67-.93.02-1.23-.54-2.29-.54-1.05 0-1.39.52-2.27.56-.91.04-1.61-.9-2.19-1.73-1.19-1.72-2.1-4.86-.88-6.98.6-1.05 1.67-1.71 2.83-1.73.88-.02 1.71.59 2.29.59.57 0 1.61-.73 2.72-.62.46.02 1.76.19 2.59 1.42-.07.04-1.55.91-1.54 2.62ZM14.6 6.5c.47-.57.79-1.36.7-2.15-.68.03-1.5.46-1.99 1.02-.44.5-.83 1.3-.73 2.06.76.06 1.54-.39 2.02-.93Z"/>
+
+                    </svg>
+
+                </button>
+
+            </div>
+
+
+            <!-- LOGIN LINK -->
+            <div class="si-auth-switch">
+
+                <p>
+                    Already have an account?
+
+                    <a href="login.html">
+                        Login
+                    </a>
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN JAVASCRIPT -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

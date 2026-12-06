@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Suvai Illam | Authentic South Indian Tiffin Restaurant</title>
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" href="images/logo.png">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+    <!-- ==========================================
+         HEADER SECTION
+    =========================================== -->
+
+    <header class="si-header">
+
+        <div class="si-header-container">
+
+            <!-- LOGO -->
+            <div class="si-logo">
+
+                <a href="index.html">
+                    <img src="images/logo.png"
+                         alt="Suvai Illam Logo">
+                </a>
+
+            </div>
+
+
+            <!-- HEADER CONTENT -->
+            <div class="si-header-content" id="siHeaderContent">
+
+                <!-- NAVIGATION -->
+                <nav class="si-navigation" aria-label="Main Navigation">
+
+                    <ul class="si-nav-list">
+
+                        <!-- HOME DROPDOWN -->
+                        <li class="si-nav-item si-has-dropdown">
+
+                            <div class="si-nav-link-wrap">
+
+                                <a href="index.html" class="si-nav-link">
+                                    Home
+                                </a>
+
+                                <button class="si-dropdown-toggle"
+                                        type="button"
+                                        aria-label="Toggle Home submenu"
+                                        aria-expanded="false">
+
+                                    <i class="fa-solid fa-chevron-down"></i>
+
+                                </button>
+
+                            </div>
+
+                            <ul class="si-dropdown-menu">
+
+                                <li>
+                                    <a href="index.html">Home 1</a>
+                                </li>
+
+                                <li>
+                                    <a href="home-2.html">Home 2</a>
+                                </li>
+
+                            </ul>
+
+                        </li>
+
+
+                        <!-- OUR STORY -->
+                        <li class="si-nav-item">
+
+                            <a href="our-story.html" class="si-nav-link">
+                                Our Story
+                            </a>
+
+                        </li>
+
+
+                        <!-- OUR MENU DROPDOWN -->
+                        <li class="si-nav-item si-has-dropdown">
+
+                            <div class="si-nav-link-wrap">
+
+                                <a href="menu.html" class="si-nav-link">
+                                    Our Menu
+                                </a>
+
+                                <button class="si-dropdown-toggle"
+                                        type="button"
+                                        aria-label="Toggle Menu submenu"
+                                        aria-expanded="false">
+
+                                    <i class="fa-solid fa-chevron-down"></i>
+
+                                </button>
+
+                            </div>
+
+                            <ul class="si-dropdown-menu">
+
+                                <li>
+                                    <a href="breakfast.html">Breakfast</a>
+                                </li>
+
+                                <li>
+                                    <a href="lunch.html">Lunch</a>
+                                </li>
+
+                                <li>
+                                    <a href="dinner.html">Dinner</a>
+                                </li>
+
+                                <li>
+                                    <a href="snacks-sweets.html">
+                                        Snacks & Sweets
+                                    </a>
+                                </li>
+
+                                
+
+                            </ul>
+
+                        </li>
+
+
+                        <!-- CONTACT US -->
+                        <li class="si-nav-item">
+
+                            <a href="contact.html" class="si-nav-link">
+                                Contact Us
+                            </a>
+
+                        </li>
+
+                    </ul>
+
+                </nav>
+
+
+                <!-- HEADER ACTIONS -->
+                <div class="si-header-actions">
+
+                    <!-- RTL TOGGLE -->
+                    <button class="si-header-icon-btn"
+                            type="button"
+                            id="siRtlToggle"
+                            aria-label="Toggle RTL"
+                            title="RTL Mode">
+
+                        <i class="fa-solid fa-right-left"></i>
+
+                    </button>
+
+
+                    <!-- DARK MODE TOGGLE -->
+                    <button class="si-header-icon-btn"
+                            type="button"
+                            id="siThemeToggle"
+                            aria-label="Toggle Dark Mode"
+                            title="Dark Mode">
+
+                        <i class="fa-solid fa-moon"></i>
+
+                    </button>
+
+
+                    <!-- LOGIN BUTTON -->
+                    <a href="login.html" class="si-login-btn">
+
+                        <i class="fa-regular fa-user"></i>
+
+                        <span>Login</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- MOBILE MENU TOGGLE -->
+            <button class="si-menu-toggle"
+                    type="button"
+                    id="siMenuToggle"
+                    aria-label="Open Menu"
+                    aria-controls="siHeaderContent"
+                    aria-expanded="false">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+    =========================================== -->
+
+    
+<main class="si-main">
+
+<!-- ==========================================
+     CONTACT PAGE - HERO SECTION
+========================================== -->
+
+<section class="si-contact-hero">
+
+    <!-- DECORATIVE FLOWER -->
+    <div class="si-contact-hero-flower">
+        <i class="fa-solid fa-gear"></i>
+    </div>
+
+
+    <!-- HERO CONTENT -->
+    <div class="si-contact-hero-container">
+
+        <!-- EYEBROW LABEL -->
+        <div class="si-contact-hero-label">
+            CONTACT US
+        </div>
+
+
+        <!-- MAIN HEADING -->
+        <h1 class="si-contact-hero-title">
+            Get in Touch
+            <span>With Suvai Illam</span>
+        </h1>
+
+
+        <!-- DESCRIPTION -->
+        <p class="si-contact-hero-description">
+            Have a question, feedback, reservation request or a special occasion?
+            <span>We're always happy to hear from you.</span>
+        </p>
+
+
+        <!-- BREADCRUMB -->
+        <div class="si-contact-hero-breadcrumb">
+
+            <a href="index.html">Home</a>
+
+            <i class="fa-solid fa-chevron-right"></i>
+
+            <span>Contact</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACT INFORMATION SECTION ================= -->
+
+<section class="si-contact-info">
+
+    <!-- Decorative Elements -->
+    <div class="si-contact-info-decoration si-contact-info-decoration-top">
+        <i class="fa-solid fa-leaf"></i>
+    </div>
+
+    <div class="si-contact-info-decoration si-contact-info-decoration-bottom">
+        <i class="fa-solid fa-leaf"></i>
+    </div>
+
+    <div class="si-contact-info-container">
+
+        <!-- SECTION HEADING -->
+        <div class="si-contact-info-heading">
+
+            <span class="si-contact-info-leaf">
+                <i class="fa-solid fa-seedling"></i>
+            </span>
+
+            <div class="si-contact-info-title-wrap">
+                <span class="si-contact-info-line"></span>
+                <h2>Contact Information</h2>
+                <span class="si-contact-info-line"></span>
+            </div>
+
+            <p>
+                Reach out to us anytime. We're here to help with reservations,
+                events or any inquiries.
+            </p>
+
+        </div>
+
+
+        <!-- CONTACT INFORMATION CARDS -->
+        <div class="si-contact-info-grid">
+
+            <!-- PHONE CARD -->
+            <div class="si-contact-info-card">
+
+                <div class="si-contact-info-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+
+                <h3>Call Us</h3>
+
+                <p class="si-contact-info-detail">
+                    +91 98765 43210
+                </p>
+
+                <a href="tel:+919876543210" class="si-contact-info-btn">
+                    <i class="fa-solid fa-phone"></i>
+                    <span>Call Now</span>
+                </a>
+
+            </div>
+
+
+            <!-- EMAIL CARD -->
+            <div class="si-contact-info-card">
+
+                <div class="si-contact-info-icon">
+                    <i class="fa-regular fa-envelope"></i>
+                </div>
+
+                <h3>Email Us</h3>
+
+                <p class="si-contact-info-detail">
+                    info@suvaiillam.com
+                </p>
+
+                <a href="mailto:info@suvaiillam.com" class="si-contact-info-btn">
+                    <i class="fa-regular fa-envelope"></i>
+                    <span>Send Email</span>
+                </a>
+
+            </div>
+
+
+            <!-- LOCATION CARD -->
+            <div class="si-contact-info-card">
+
+                <div class="si-contact-info-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <h3>Find Us</h3>
+
+                <p class="si-contact-info-detail">
+                    No. 12, Gandhi Street,<br>
+                    T. Nagar, Chennai – 600017
+                </p>
+
+                <a href="#location" class="si-contact-info-btn">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Get Directions</span>
+                </a>
+
+            </div>
+
+
+            <!-- OPENING HOURS CARD -->
+            <div class="si-contact-info-card">
+
+                <div class="si-contact-info-icon">
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+
+                <h3>Opening Hours</h3>
+
+                <div class="si-contact-info-hours">
+
+                    <div class="si-contact-info-hour-row">
+                        <span>Mon – Sat</span>
+                        <span>11:00 AM – 11:00 PM</span>
+                    </div>
+
+                    <div class="si-contact-info-hour-row">
+                        <span>Sunday</span>
+                        <span>10:00 AM – 10:00 PM</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        
+
+    </div>
+
+</section>
+
+<!-- ================= END CONTACT INFORMATION SECTION ================= -->
+
+<!-- ================= GET IN TOUCH SECTION ================= -->
+
+<section class="si-getintouch-section">
+
+    <div class="si-getintouch-container">
+
+        <!-- LEFT SIDE - CONTACT FORM -->
+        <div class="si-getintouch-form-wrapper">
+
+            <div class="si-getintouch-heading">
+
+                <div class="si-getintouch-heading-icon">
+                    <i class="fa-solid fa-bowl-food"></i>
+                </div>
+
+                <div class="si-getintouch-title-row">
+                    <span class="si-getintouch-title-line"></span>
+                    <h2>Get in Touch</h2>
+                    <span class="si-getintouch-title-line"></span>
+                </div>
+
+                <p>
+                    Have a question, reservation request or special event?
+                    <span>Send us a message and we'll get back to you soon.</span>
+                </p>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+            <form class="si-getintouch-form" id="siContactForm">
+
+                <div class="si-getintouch-fields">
+
+                    <!-- NAME -->
+                    <div class="si-getintouch-field">
+                        <i class="fa-regular fa-user"></i>
+                        <input type="text"
+                               id="contactName"
+                               name="name"
+                               placeholder="Your Name *"
+                               autocomplete="name"
+                               required>
+                    </div>
+
+
+                    <!-- EMAIL -->
+                    <div class="si-getintouch-field">
+                        <i class="fa-regular fa-envelope"></i>
+                        <input type="email"
+                               id="contactEmail"
+                               name="email"
+                               placeholder="Your Email *"
+                               autocomplete="email"
+                               required>
+                    </div>
+
+
+                    <!-- PHONE -->
+                    <div class="si-getintouch-field">
+                        <i class="fa-solid fa-phone"></i>
+                        <input type="tel"
+                               id="contactPhone"
+                               name="phone"
+                               placeholder="Phone Number"
+                               autocomplete="tel">
+                    </div>
+
+
+                    <!-- SUBJECT -->
+                    <div class="si-getintouch-field si-getintouch-select-field">
+                        <i class="fa-solid fa-tag"></i>
+
+                        <select id="contactSubject" name="subject" required>
+                            <option value="" disabled selected>
+                                Select Subject
+                            </option>
+                            <option value="General Enquiry">General Enquiry</option>
+                            <option value="Table Reservation">Table Reservation</option>
+                            <option value="Private Events">Private Events</option>
+                            <option value="Feedback">Feedback</option>
+                            <option value="Other">Other</option>
+                        </select>
+
+                        <i class="fa-solid fa-chevron-down si-getintouch-select-arrow"></i>
+                    </div>
+
+                </div>
+
+
+                <!-- MESSAGE -->
+                <div class="si-getintouch-message-field">
+                    <i class="fa-regular fa-message"></i>
+
+                    <textarea id="contactMessage"
+                              name="message"
+                              placeholder="Your Message *"
+                              rows="5"
+                              required></textarea>
+                </div>
+
+
+                <!-- SUBMIT BUTTON -->
+                <button type="submit" class="si-getintouch-submit-btn">
+                    <i class="fa-regular fa-paper-plane"></i>
+                    <span>Send Message</span>
+                </button>
+
+            </form>
+
+
+            <
+
+        </div>
+
+
+        <!-- RIGHT SIDE - FOOD IMAGE -->
+        <div class="si-getintouch-visual">
+
+            <div class="si-getintouch-image-frame">
+
+                <img src="images/contact-form-food.jpg"
+                     alt="Traditional South Indian idli, vada and chutneys">
+
+            </div>
+
+
+            <!-- DECORATIVE MESSAGE -->
+            <div class="si-getintouch-message-badge">
+
+                <i class="fa-solid fa-seedling"></i>
+
+                <h3>
+                    We'd Love
+                    <span>to Hear</span>
+                    <span>From You</span>
+                </h3>
+
+                <div class="si-getintouch-badge-line"></div>
+
+            </div>
+
+
+            <!-- DECORATIVE PLANT -->
+            <div class="si-getintouch-plant">
+                <i class="fa-solid fa-leaf"></i>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= END GET IN TOUCH SECTION ================= -->
+
+<!-- ================= VISIT OUR RESTAURANT SECTION ================= -->
+
+<section class="si-visit-section" id="location">
+
+    <div class="si-visit-container">
+
+        <!-- LEFT SIDE - GOOGLE MAP -->
+        <div class="si-visit-map-wrapper">
+
+            <div class="si-visit-map-frame">
+
+                <iframe
+                    src="https://maps.google.com/maps?q=Gandhi%20Street%2C%20T%20Nagar%2C%20Chennai%20600017&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    title="Suvai Illam Restaurant Location"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT SIDE - RESTAURANT DETAILS -->
+        <div class="si-visit-content">
+
+            <!-- HEADING -->
+            <div class="si-visit-heading">
+
+                <div class="si-visit-heading-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <h2>Visit Our Restaurant</h2>
+
+                <p>
+                    Come and experience the authentic taste of South India
+                    at Suvai Illam.
+                </p>
+
+                <div class="si-visit-heading-divider">
+                    <span></span>
+                    <i class="fa-solid fa-spa"></i>
+                    <span></span>
+                </div>
+
+            </div>
+
+
+            <!-- RESTAURANT DETAILS BOX -->
+            <div class="si-visit-details">
+
+
+                <!-- ADDRESS -->
+                <div class="si-visit-detail-row">
+
+                    <div class="si-visit-detail-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+
+                    <h3>Our Address</h3>
+
+                    <p>
+                        No. 12, Gandhi Street,<br>
+                        T. Nagar, Chennai – 600017
+                    </p>
+
+                </div>
+
+
+                <!-- PHONE -->
+                <div class="si-visit-detail-row">
+
+                    <div class="si-visit-detail-icon">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+
+                    <h3>Call Us</h3>
+
+                    <p>
+                        <a href="tel:+919876543210">
+                            +91 98765 43210
+                        </a>
+                    </p>
+
+                </div>
+
+
+                <!-- OPENING HOURS -->
+                <div class="si-visit-detail-row">
+
+                    <div class="si-visit-detail-icon">
+                        <i class="fa-regular fa-clock"></i>
+                    </div>
+
+                    <h3>Opening Hours</h3>
+
+                    <div class="si-visit-hours">
+
+                        <p>
+                            <span>Mon – Sat</span>
+                            <span>11:00 AM – 11:00 PM</span>
+                        </p>
+
+                        <p>
+                            <span>Sunday</span>
+                            <span>10:00 AM – 10:00 PM</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- GET DIRECTIONS BUTTON -->
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=No.12%20Gandhi%20Street%2C%20T.Nagar%2C%20Chennai%20600017"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="si-visit-directions-btn">
+
+                <i class="fa-solid fa-location-dot"></i>
+                <span>Get Directions</span>
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- BOTTOM RESTAURANT ILLUSTRATION -->
+    <div class="si-visit-bottom-art">
+
+        <img
+            src="images/contact-visit-restaurant-lineart.png"
+            alt="Traditional South Indian restaurant illustration">
+
+    </div>
+
+</section>
+
+<!-- ================= END VISIT OUR RESTAURANT SECTION ================= -->
+
+</main>
+
+
+
+    <!-- ==========================================
+         FOOTER SECTION
+    =========================================== -->
+
+    
+<!-- ==========================================
+     FOOTER SECTION
+========================================== -->
+
+<footer class="si-footer">
+
+    <div class="si-footer-container">
+
+        <div class="si-footer-grid">
+
+            <!-- BRAND COLUMN -->
+            <div class="si-footer-brand">
+
+                <a href="index.html" class="si-footer-logo">
+                    <img src="images/logo.png"
+                         alt="Suvai Illam Logo">
+                </a>
+
+                <p class="si-footer-description">
+                    Bringing the authentic taste of South India
+                    to your table with traditional recipes,
+                    fresh ingredients and homely flavours.
+                </p>
+
+                <!-- SOCIAL LINKS -->
+                <div class="si-footer-social">
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+
+                    <a href="#" aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK LINKS -->
+            <div class="si-footer-column">
+
+                <h3 class="si-footer-title">Quick Links</h3>
+
+                <ul class="si-footer-links">
+
+                    <li>
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li>
+                        <a href="our-story.html">Our Story</a>
+                    </li>
+
+                    <li>
+                        <a href="menu.html">Our Menu</a>
+                    </li>
+
+                    <li>
+                        <a href="contact.html">Contact Us</a>
+                    </li>
+
+                    <li>
+                        <a href="login.html">Login</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- OUR MENU -->
+            <div class="si-footer-column">
+
+                <h3 class="si-footer-title">Our Menu</h3>
+
+                <ul class="si-footer-links">
+
+                    <li>
+                        <a href="breakfast.html">Breakfast</a>
+                    </li>
+
+                    <li>
+                        <a href="lunch.html">Lunch</a>
+                    </li>
+
+                    <li>
+                        <a href="dinner.html">Dinner</a>
+                    </li>
+
+                    <li>
+                        <a href="snacks-sweets.html">
+                            Snacks & Sweets
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="beverages.html">Beverages</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- CONTACT INFORMATION -->
+            <div class="si-footer-column si-footer-contact">
+
+                <h3 class="si-footer-title">Get In Touch</h3>
+
+                <ul class="si-footer-contact-list">
+
+                    <li>
+
+                        <span class="si-footer-contact-icon">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </span>
+
+                        <span>
+                            Your Restaurant Address,
+                            Chennai, Tamil Nadu.
+                        </span>
+
+                    </li>
+
+                    <li>
+
+                        <span class="si-footer-contact-icon">
+                            <i class="fa-solid fa-phone"></i>
+                        </span>
+
+                        <a href="tel:+910000000000">
+                            +91 00000 00000
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <span class="si-footer-contact-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </span>
+
+                        <a href="mailto:info@suvaiillam.com">
+                            info@suvaiillam.com
+                        </a>
+
+                    </li>
+
+                    <li>
+
+                        <span class="si-footer-contact-icon">
+                            <i class="fa-regular fa-clock"></i>
+                        </span>
+
+                        <span>
+                            Mon - Sun: 7:00 AM - 10:00 PM
+                        </span>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER BOTTOM -->
+        <div class="si-footer-bottom">
+
+            <p>
+                © 2026 Suvai Illam. All Rights Reserved.
+            </p>
+
+            <div class="si-footer-bottom-links">
+
+                <a href="privacy-policy.html">Privacy Policy</a>
+
+                <a href="terms-conditions.html">
+                    Terms & Conditions
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<!-- END FOOTER SECTION -->
+
+
+
+    <!-- ==========================================
+         JAVASCRIPT
+    =========================================== -->
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>

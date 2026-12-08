@@ -12891,17 +12891,6 @@ html.dark-mode .si-contact-hero::after {
                 background 0.35s ease;
 }
 
-/* Decorative inner card border */
-
-.si-contact-info-card::before {
-    content: "";
-    position: absolute;
-    inset: 9px;
-    border: 1px solid rgba(217, 149, 118, 0.45);
-    border-radius: 21px;
-    pointer-events: none;
-}
-
 .si-contact-info-card:hover {
     transform: translateY(-8px);
     background: #FFF8EF;
@@ -13081,10 +13070,6 @@ html.dark-mode .si-contact-info-heading p {
 
 html.dark-mode .si-contact-info-card {
     background: var(--si-white);
-    border-color: var(--si-border);
-}
-
-html.dark-mode .si-contact-info-card::before {
     border-color: var(--si-border);
 }
 

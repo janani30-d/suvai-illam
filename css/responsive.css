@@ -3067,7 +3067,6 @@ html[dir="rtl"] .si-why-button:hover i {
 
 }
 
-
 /* =========================================
    SECTION 6 - RTL CSS
 ========================================= */
@@ -3941,6 +3940,12 @@ html[dir="rtl"] .si-cta-image-decoration {
     .si-home2-hero-decoration {
         width: 13%;
         opacity: 0.95;
+    }
+
+    .si-home2-village {
+        left: 3%;
+        width: 80%;
+        max-height: 135px;
     }
 
     .si-home2-hero-container {
@@ -7390,6 +7395,8 @@ html[dir="rtl"] .si-sweet-btn:hover i {
 
     .si-promise-content p {
         font-size: 19px;
+        margin: 0 auto;
+        text-align: center;
     }
 
     .si-promise-image {
@@ -8224,6 +8231,7 @@ html[dir="rtl"] .si-final-cta-jasmine {
     .si-story-hero {
         min-height: 490px;
         background-position: 58% center;
+        flex-direction: column;
     }
 
     .si-story-hero-overlay {
@@ -8240,6 +8248,7 @@ html[dir="rtl"] .si-final-cta-jasmine {
     }
 
     .si-story-hero-decoration {
+        width: 100%;
         margin-bottom: 14px;
     }
 
@@ -15563,12 +15572,43 @@ html[dir="rtl"] .si-favourites-dish-link:hover i {
     }
 
     .si-breakfast-menu-highlights {
+        position: relative;
         grid-template-columns: repeat(2, 1fr);
+        align-items: stretch;
         gap: 12px 0;
+    }
+
+    .si-breakfast-menu-highlights::after {
+        position: absolute;
+        top: 12px;
+        bottom: 12px;
+        left: 50%;
+        width: 1px;
+        background: rgba(166, 75, 42, 0.35);
+        content: "";
+        transform: translateX(-50%);
+    }
+
+    .si-breakfast-highlight-item {
+        display: grid;
+        grid-template-columns: 34px minmax(0, 1fr);
+        align-items: center;
+        justify-content: stretch;
+        border-right: none;
     }
 
     .si-breakfast-highlight-item:nth-child(2) {
         border-right: none;
+    }
+
+    .si-breakfast-highlight-item > i {
+        display: grid;
+        flex: 0 0 34px;
+        width: 34px;
+        min-width: 34px;
+        height: 34px;
+        place-items: center start;
+        text-align: left;
     }
 
 }
@@ -15840,6 +15880,27 @@ html[dir="rtl"] .si-favourites-dish-link:hover i {
 /* =========================================
    RTL SUPPORT
 ========================================= */
+
+@media (max-width: 480px) {
+
+    .si-breakfast-menu-filters {
+        justify-content: center;
+        flex-wrap: wrap;
+        overflow: visible;
+        gap: 8px;
+        padding: 4px 0 12px;
+        scrollbar-width: none;
+    }
+
+    .si-breakfast-menu-filters::-webkit-scrollbar {
+        display: none;
+    }
+
+    .si-menu-filter {
+        flex-shrink: 0;
+    }
+
+}
 
 html[dir="rtl"] .si-complete-breakfast-section {
     direction: rtl;
@@ -16153,7 +16214,6 @@ html[dir="rtl"] .si-breakfast-highlight-item:nth-child(2) {
     }
 
 }
-
 
 /* =========================================
    RTL - RIGHT TO LEFT
@@ -16969,6 +17029,13 @@ html.dark-mode[dir="rtl"] .si-lunch-category-card {
         height: 280px;
     }
 
+    .si-signature-lunch-badge {
+        top: 22px;
+        left: 50%;
+        white-space: nowrap;
+        transform: translateX(-50%);
+    }
+
     .si-signature-lunch-card-content {
         padding: 0 25px 25px;
     }
@@ -17188,6 +17255,22 @@ html[dir="rtl"] .si-signature-lunch-order-btn:hover i {
 
     html[dir="rtl"] .si-signature-lunch-badge {
         right: 12px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .si-signature-lunch-badge {
+        top: 20px;
+        left: 50%;
+        white-space: nowrap;
+        transform: translateX(-50%);
+    }
+
+    html[dir="rtl"] .si-signature-lunch-badge {
+        right: auto;
+        left: 50%;
     }
 
 }
@@ -17626,7 +17709,7 @@ html[dir="rtl"] .si-meals-accompaniment-item {
     .si-variety-rice-card {
         min-height: 155px;
         gap: 10px;
-        padding: 12px;
+        padding: 16px;
     }
 
     .si-variety-rice-card-image {
@@ -17640,6 +17723,7 @@ html[dir="rtl"] .si-meals-accompaniment-item {
     }
 
     .si-variety-rice-order-btn {
+        margin: 5px 4px;
         padding: 8px 11px;
         font-size: 12px;
     }
@@ -17768,9 +17852,12 @@ html[dir="rtl"] .si-meals-accompaniment-item {
 
     .si-variety-rice-badge {
         top: 20px;
-        left: 15px;
+        left: 50%;
+        z-index: 6;
         padding: 9px 12px;
         font-size: 12px;
+        white-space: nowrap;
+        transform: translateX(-50%);
     }
 
     .si-variety-rice-featured-content {
@@ -18716,6 +18803,11 @@ html[dir="rtl"] .si-meals-accompaniment-item {
         height: 100px;
     }
 
+    .si-dinner-category-arrow {
+        right: 14px;
+        bottom: 4px;
+    }
+
 }
 
 
@@ -18830,8 +18922,8 @@ html[dir="rtl"] .si-meals-accompaniment-item {
     }
 
     .si-dinner-category-card {
-        min-height: 145px;
-        padding: 18px 18px 18px 20px;
+        min-height: 170px;
+        padding: 18px 18px 24px 20px;
     }
 
     .si-dinner-category-content {
@@ -18854,7 +18946,7 @@ html[dir="rtl"] .si-meals-accompaniment-item {
 
     .si-dinner-category-arrow {
         right: 12px;
-        bottom: 10px;
+        bottom: 8px;
         width: 28px;
         height: 28px;
         font-size: 11px;
@@ -20089,6 +20181,23 @@ html[dir="rtl"] .si-dinner-collection-card-content {
 /* ==========================================
    RTL SUPPORT
 ========================================== */
+
+@media (max-width: 480px) {
+
+    .si-complete-dinner-filters {
+        justify-content: center;
+        flex-wrap: wrap;
+        overflow: visible;
+        gap: 8px;
+        margin: 0 0 25px;
+        padding: 5px 0 12px;
+    }
+
+    .si-dinner-menu-filter {
+        flex-shrink: 0;
+    }
+
+}
 
 html[dir="rtl"] .si-complete-dinner-heading {
     direction: rtl;
@@ -22935,3 +23044,4 @@ html[dir="rtl"] .si-getintouch-message-field textarea {
     direction: rtl;
     text-align: right;
 }
+

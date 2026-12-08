@@ -22903,3 +22903,35 @@ html[dir="rtl"] .si-home2-hero-indicators {
     }
 
 }
+html[dir="rtl"] .si-getintouch-message-field > i {
+    left: 24px;
+    right: auto;
+}
+
+html[dir="rtl"] .si-getintouch-message-field textarea {
+    direction: rtl;
+    text-align: right;
+    padding-left: 58px;
+    padding-right: 20px;
+}
+/* RTL Message Icon - Top Left Corner */
+html[dir="rtl"] .si-getintouch-message-field {
+    position: relative;
+}
+
+html[dir="rtl"] .si-getintouch-message-field > i {
+    position: absolute;
+    top: 20px !important;
+    left: 20px !important;
+    right: auto !important;
+    margin: 0 !important;
+    transform: none !important;
+    z-index: 2;
+}
+
+html[dir="rtl"] .si-getintouch-message-field textarea {
+    padding-left: 55px !important;
+    padding-right: 20px !important;
+    direction: rtl;
+    text-align: right;
+}

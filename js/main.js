@@ -1061,3 +1061,42 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
+
+
+
+
+
+
+
+
+
+// SCROLL TO TOP
+document.addEventListener("DOMContentLoaded", function () {
+
+    const scrollTopBtn = document.getElementById("siScrollTop");
+
+    if (!scrollTopBtn) return;
+
+    // Show button after scrolling
+    window.addEventListener("scroll", function () {
+
+        if (window.scrollY > 300) {
+            scrollTopBtn.classList.add("show");
+        } else {
+            scrollTopBtn.classList.remove("show");
+        }
+
+    });
+
+    // Scroll to top on click
+    scrollTopBtn.addEventListener("click", function () {
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+    });
+
+});

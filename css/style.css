@@ -22852,3 +22852,156 @@ html.dark-mode .si-auth-social-btn[aria-label="Sign up with Apple"] svg path {
     height: auto;
     object-fit: contain;
 }
+/* Active Navigation Menu */
+.si-nav-link.active,
+.si-dropdown-menu a.active {
+    color: #A64B2A !important;
+    font-weight: 700;
+}
+
+/* Active Menu Underline */
+.si-nav-link.active {
+    position: relative;
+}
+
+.si-nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -8px;
+    width: 100%;
+    height: 2px;
+    background: #A64B2A;
+    border-radius: 2px;
+}
+
+/* Hover Color */
+.si-nav-link:hover,
+.si-dropdown-menu a:hover {
+    color: #A64B2A;
+}
+/* Active Navigation Menu */
+.si-nav-link.active,
+.si-dropdown-menu a.active {
+    color: #A64B2A !important;
+    font-weight: 700;
+}
+
+/* Hover Color */
+.si-nav-link:hover,
+.si-dropdown-menu a:hover {
+    color: #A64B2A;
+}
+
+/* Remove Underline */
+.si-nav-link.active::after {
+    display: none !important;
+}
+
+
+
+
+/* SCROLL TO TOP BUTTON */
+.si-scroll-top {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    width: 48px;
+    height: 48px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #A64B2A;
+    color: #F3E5D0;
+
+    border: 2px solid #A64B2A;
+    border-radius: 8px;
+
+    font-size: 18px;
+    cursor: pointer;
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(15px);
+
+    transition: all 0.3s ease;
+    z-index: 9999;
+}
+
+.si-scroll-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.si-scroll-top:hover {
+    background: transparent;
+    color: #A64B2A;
+    border-color: #A64B2A;
+}
+
+/* RTL */
+html[dir="rtl"] .si-scroll-top {
+    right: auto;
+    left: 25px;
+}
+
+/* DARK MODE */
+html.dark-mode .si-scroll-top {
+    background: #D99576;
+    border-color: #D99576;
+    color: #241712;
+}
+
+html.dark-mode .si-scroll-top:hover {
+    background: transparent;
+    color: #D99576;
+}
+
+/* MOBILE */
+@media (max-width: 576px) {
+    .si-scroll-top {
+        width: 42px;
+        height: 42px;
+        right: 15px;
+        bottom: 15px;
+        font-size: 16px;
+    }
+
+    html[dir="rtl"] .si-scroll-top {
+        right: auto;
+        left: 15px;
+    }
+}
+/* Center Testimonial Quote Border */
+.si-testimonial-card.featured .si-testimonial-quote {
+    border: 2px solid #A64B2A !important;
+    box-sizing: border-box;
+}
+
+
+
+/* Featured Center Quote - Primary Border */
+.si-testimonial-card-featured .si-testimonial-quote {
+    border: 2px solid #A64B2A !important;
+    border-top: none !important;
+    border-radius: 0 0 22px 22px;
+    box-sizing: border-box;
+    background: #F3E5D0;
+    z-index: 2;
+}
+
+.si-testimonial-card-featured .si-testimonial-quote i {
+    color: #A64B2A;
+}
+/* Center Quote Badge */
+.si-testimonial-card-featured .si-testimonial-quote {
+    border: none !important;
+    outline: none !important;
+    box-shadow: inset 0 0 0 2px #A64B2A;
+    border-radius: 0 0 22px 22px;
+    background: #F3E5D0;
+    z-index: 2;
+}
